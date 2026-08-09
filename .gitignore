@@ -1,0 +1,22 @@
+# Xcode
+build/
+*.xcuserstate
+*.xcworkspace
+xcuserdata/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+!default.xcworkspace
+!default.xcuserstate
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+*.xcodeproj
+!project.yml
+
+# macOS
+.DS_Store
+
+# DerivedData
+DerivedData/
